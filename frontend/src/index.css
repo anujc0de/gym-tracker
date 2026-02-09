@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+body {
+  background-color: #0f1115;
+  color: #d1d5db;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.gym-card {
+  background-color: #1a1d23;
+  border-radius: 0.75rem;
+  border: 1px solid #1f2937;
+}
+
+.gym-input {
+  width: 100%;
+  background-color: #252830;
+  border: 1px solid #374151;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: white;
+  transition: all 0.2s;
+}
+
+.gym-input::placeholder {
+  color: #6b7280;
+}
+
+.gym-input:focus {
+  outline: none;
+  border-color: #a3e635;
+  box-shadow: 0 0 0 1px #a3e635;
+}
+
+.gym-input-error {
+  border-color: #ef4444 !important;
+}
+
+.gym-input-error:focus {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 1px #ef4444 !important;
+}
+
+.gym-btn-primary {
+  width: 100%;
+  background-color: #a3e635;
+  color: black;
+  font-weight: 700;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.gym-btn-primary:hover {
+  background-color: #84cc16;
+}
+
+.gym-btn-primary:disabled {
+  background-color: #374151;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.gym-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.member-item {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-left-width: 4px;
+  border-left-color: transparent;
+}
+
+.member-item:hover {
+  background-color: #252830;
+}
+
+.member-item.active {
+  background-color: #a3e635;
+  color: black;
+  border-left-color: #a3e635;
+}
+
+.history-row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #1f2937;
+  align-items: center;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
